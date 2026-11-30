@@ -1,3 +1,4 @@
+
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long
@@ -16,13 +17,16 @@ void solve()
     double x, y, h, nn;
     cin >> x >> y >> h >> nn;
 
+    int n = round((nn - x) / h);
+
     cout << fixed << setprecision(9);
 
-    for (int i = 0; i < round(nn / h); i += 1)
+    for (int i = 0; i < n; i += 1)
     {
         y = y + h * f(x, y);
         x = x + h;
     }
+
     cout << y << endl;
 }
 
