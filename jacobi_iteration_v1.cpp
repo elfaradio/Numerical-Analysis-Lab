@@ -27,7 +27,7 @@ void solve()
             return;
         }
 
-        x0[i] = a[i][n] / a[i][i];
+        x0[i] = 0;
     }
 
     double er = 1e-6;
@@ -57,8 +57,7 @@ void solve()
                 return;
             }
 
-            if (fabs(x[i] - x0[i]) >
-                er * max(fabs(x[i]), 1e-12))
+            if (fabs(x[i] - x0[i]) > er)
             {
                 nn = 1;
             }
